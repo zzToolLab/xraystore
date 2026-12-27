@@ -1,0 +1,584 @@
+{
+  "version": 46,
+  "lastUpdated": "2026-11-30",
+  "rules": [
+    {
+      "id": "foreign-apple-mainboard-solder",
+      "label": "外版苹果·主板焊锡提示",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "brandIds": [
+          "10530"
+        ],
+        "purchaseChannel": "foreign",
+        "exceptGroups": [
+          "gE",
+          "gD",
+          "gB",
+          "gC",
+          "gF"
+        ]
+      },
+      "targetOptions": [
+        "196794",
+        "200722"
+      ],
+      "action": "lowPriority"
+    },
+    {
+      "id": "backcover-other-repair",
+      "label": "后壳-其他维修特征建议",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "brandIds": [
+          "10532"
+        ],
+        "classifyConfIds": [
+          "40",
+          "41",
+          "77",
+          "78",
+          "150",
+          "802",
+          "902",
+          "42",
+          "151",
+          "803",
+          "1084",
+          "1085",
+          "1086"
+        ],
+        "exceptGroups": [
+          "gE",
+          "gD",
+          "gF",
+          "gC",
+          "gB"
+        ]
+      },
+      "targetOptions": [
+        "204724",
+        "203836"
+      ],
+      "action": "suggest"
+    },
+    {
+      "id": "foldable-backcover-repair-suggest",
+      "label": "折叠机中框其他维修提醒",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "exceptGroups": [
+          "gE",
+          "gD",
+          "gC",
+          "gB",
+          "gF"
+        ],
+        "classifyConfIds": [
+          "21092",
+          "21168",
+          "21099",
+          "21096",
+          "21319",
+          "21243",
+          "21250",
+          "24598",
+          "21247",
+          "24583",
+          "24586",
+          "24589",
+          "24448",
+          "24451",
+          "24454",
+          "24463"
+        ]
+      },
+      "targetOptions": [
+        "204724",
+        "203836"
+      ],
+      "action": "suggest"
+    },
+    {
+      "id": "vivo-battery-repair",
+      "label": "vivo电池算法检测建议",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "brandIds": [
+          "10534"
+        ],
+        "hasTips": false,
+        "classifyConfIds": [
+          "8196",
+          "2322",
+          "2937",
+          "9704",
+          "1661",
+          "2273",
+          "8195",
+          "9589",
+          "9705",
+          "9591",
+          "8229",
+          "2275",
+          "2938",
+          "11089",
+          "2939",
+          "8228",
+          "2323",
+          "2278",
+          "20586",
+          "9706",
+          "11090",
+          "20983",
+          "8193",
+          "3230",
+          "1662",
+          "11091",
+          "20984",
+          "8194",
+          "8230",
+          "9592",
+          "11092",
+          "20985"
+        ]
+      },
+      "targetOptions": [
+        "203839",
+        "204721"
+      ],
+      "action": "suggest"
+    },
+    {
+      "id": "screen-other-repair",
+      "label": "屏幕-其他维修特征建议",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "classifyConfIds": [
+          "261",
+          "263",
+          "264",
+          "295",
+          "296",
+          "297",
+          "603",
+          "665",
+          "692",
+          "1575",
+          "604"
+        ],
+        "exceptGroups": [
+          "gE",
+          "gD",
+          "gC",
+          "gB",
+          "gF"
+        ]
+      },
+      "targetOptions": [
+        "204723",
+        "203837"
+      ],
+      "action": "suggest"
+    },
+    {
+      "id": "apple-screen-ic-suggest",
+      "label": "苹果-屏幕IC样式不符建议",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "classifyConfIds": [
+          "1157",
+          "1158",
+          "1166"
+        ],
+        "exceptGroups": [
+          "gE",
+          "gD",
+          "gC",
+          "gB",
+          "gF"
+        ]
+      },
+      "targetOptions": [
+        "199411",
+        "199345"
+      ],
+      "action": "suggest"
+    },
+    {
+      "id": "huawei-screen-repair-disable",
+      "label": "禁用屏幕类其他维修（仅 5 款华为机型放行）",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "excludeModelIds": [
+          "125986",
+          "126364",
+          "127849",
+          "31940",
+          "144349"
+        ],
+        "exceptGroups": [
+          "gD",
+          "gE",
+          "gF"
+        ]
+      },
+      "targetOptions": [
+        "204723",
+        "203837"
+      ],
+      "action": "disable"
+    },
+    {
+      "id": "huawei-backcover-repair-disable",
+      "label": "禁用后壳类其他维修（安卓机型仅 10 款华为机型放行）",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "excludeBrandIds": [
+          "10530"
+        ],
+        "excludeModelIds": [
+          "125986",
+          "126364",
+          "31940",
+          "240859",
+          "240860",
+          "241057",
+          "46515",
+          "89277",
+          "127851",
+          "127852",
+          "929578",
+          "883499"
+        ],
+        "exceptGroups": [
+          "gD",
+          "gE",
+          "gF"
+        ]
+      },
+      "targetOptions": [
+        "204724",
+        "203836"
+      ],
+      "action": "disable"
+    },
+    {
+      "id": "android-battery-disable",
+      "label": "安卓电池禁用",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "excludeBrandIds": [
+          "10530"
+        ],
+        "hasTips": true,
+        "exceptGroups": [
+          "gD",
+          "gE",
+          "gC",
+          "gB",
+          "gF"
+        ]
+      },
+      "targetOptions": [
+        "195235",
+        "195245",
+        "203838",
+        "204722",
+        "203839",
+        "204721"
+      ],
+      "action": "disable"
+    },
+    {
+      "id": "android-front-camera-disable",
+      "label": "安卓禁用前摄维修",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "excludeBrandIds": [
+          "10530"
+        ]
+      },
+      "targetOptions": [
+        "195242",
+        "195231"
+      ],
+      "action": "disable"
+    },
+    {
+      "id": "android-rear-camera-disable",
+      "label": "安卓禁用后摄维修",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "excludeBrandIds": [
+          "10530"
+        ]
+      },
+      "targetOptions": [
+        "195232",
+        "195241"
+      ],
+      "action": "disable"
+    },
+    {
+      "id": "android-screen-bracket-disable",
+      "label": "安卓禁用屏幕支架",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "excludeBrandIds": [
+          "10530"
+        ]
+      },
+      "targetOptions": [
+        "199410",
+        "199413"
+      ],
+      "action": "disable"
+    },
+    {
+      "id": "android-magnet-repair-disable",
+      "label": "安卓禁用磁铁维修",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "excludeBrandIds": [
+          "10530"
+        ]
+      },
+      "targetOptions": [
+        "195244",
+        "195233"
+      ],
+      "action": "disable"
+    },
+    {
+      "id": "iPhone-battery-disable",
+      "label": "苹果第三方电池禁用",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "brandIds": [
+          "10530"
+        ],
+        "hasTips": true,
+        "exceptGroups": [
+          "gD",
+          "gE",
+          "gF"
+        ]
+      },
+      "targetOptions": [
+        "203838",
+        "204722"
+      ],
+      "action": "disable"
+    },
+    {
+      "id": "android-batteryFor3-disable",
+      "label": "安卓禁用第三方电池",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "excludeBrandIds": [
+          "10530"
+        ],
+        "exceptGroups": [
+          "gE",
+          "gD",
+          "gC",
+          "gB",
+          "gF"
+        ]
+      },
+      "targetOptions": [
+        "203838",
+        "204722"
+      ],
+      "action": "disable"
+    }
+  ],
+  "exclusionGroups": [
+    {
+      "id": "screen-exclusive-full",
+      "options": [
+        "199345",
+        "199413",
+        "204723"
+      ],
+      "component": "屏幕",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "qcModes": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "id": "screen-exclusive-phase2",
+      "options": [
+        "199411",
+        "199410",
+        "203837"
+      ],
+      "component": "屏幕",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "qcModes": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "battery-exclusive-full",
+      "options": [
+        "204722",
+        "195245",
+        "204721"
+      ],
+      "component": "电池",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "qcModes": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "id": "battery-exclusive-phase2",
+      "options": [
+        "203838",
+        "195235",
+        "203839"
+      ],
+      "component": "电池",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "qcModes": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "backcover-exclusive-full",
+      "options": [
+        "195244",
+        "195243",
+        "204724"
+      ],
+      "component": "后壳",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "qcModes": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "id": "backcover-exclusive-phase2",
+      "options": [
+        "195233",
+        "195234",
+        "203836"
+      ],
+      "component": "后壳",
+      "conditions": {
+        "cateIds": [
+          "101"
+        ],
+        "qcModes": [
+          1
+        ]
+      }
+    }
+  ],
+  "exclusiveItems": [
+    {
+      "id": "phone-exclusive",
+      "options": [
+        "195249",
+        "208633",
+        "210752"
+      ],
+      "conditions": {
+        "cateIds": [
+          "101"
+        ]
+      },
+      "releaseWhenChecked": {
+        "203839": [
+          "210752"
+        ],
+        "208634": [
+          "210752"
+        ],
+        "210752": [
+          "208634",
+          "203839"
+        ]
+      }
+    },
+    {
+      "id": "earphone-exclusive",
+      "options": [
+        "199868"
+      ],
+      "conditions": {
+        "cateIds": [
+          "1100000186"
+        ]
+      }
+    },
+    {
+      "id": "stylus-exclusive",
+      "options": [
+        "203568",
+        "20648"
+      ],
+      "conditions": {
+        "cateIds": [
+          "1100000040"
+        ]
+      }
+    }
+  ]
+}
