@@ -1,6 +1,6 @@
 {
-  "version": 46,
-  "lastUpdated": "2026-11-30",
+  "version": 47,
+  "lastUpdated": "2026-12-31",
   "rules": [
     {
       "id": "foreign-apple-mainboard-solder",
@@ -579,6 +579,17 @@
           "1100000040"
         ]
       }
+    },
+    {
+      "id": "pad-exclusive",
+      "conditions": {
+        "cateIds": [
+          "119"
+        ]
+      },
+      "options": [
+        "212468"
+      ]
     }
   ]
 }
